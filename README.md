@@ -8,8 +8,8 @@ My research explores what computation looks like when every computational step c
 
 ## Research Interests
 
-• Reversible computing and reversible programming languages
-• Computability and computational complexity
-• Program inversion, partial evaluation, and self-interpretation
-• Formal semantics and machine-checked proofs
-• AI-assisted mathematical research
+- Reversible computing and reversible programming languages
+- Computability and computational complexity
+- Program inversion, partial evaluation, and self-interpretation
+- Formal semantics and machine-checked proofs
+- AI-assisted mathematical research
